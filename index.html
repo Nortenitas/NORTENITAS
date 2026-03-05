@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Norteñitas | Puro sabor del norte</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:#0f0f0f;
+color:white;
+}
+
+header{
+background:black;
+padding:18px;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:Anton;
+font-size:32px;
+color:#FFD000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1550547660-d9450f859349");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-family:Anton;
+font-size:70px;
+}
+
+.hero p{
+font-size:20px;
+margin:25px 0;
+}
+
+.btn{
+background:#FFD000;
+color:black;
+padding:16px 35px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.section h2{
+font-family:Anton;
+font-size:42px;
+text-align:center;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:12px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.reborujada{
+background:#111;
+padding:80px 20px;
+}
+
+.reborujada-container{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.combo{
+background:#FFD000;
+color:black;
+padding:60px;
+border-radius:12px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.map{
+width:100%;
+height:350px;
+border-radius:10px;
+border:0;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 22px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">NORTEÑITAS</div>
+
+<div>
+<a href="#menu">Menú</a>
+<a href="#combo">Promos</a>
+<a href="#galeria">Galería</a>
+<a href="#ubicacion">Ubicación</a>
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>PURO SABOR DEL NORTE</h1>
+
+<p>Hamburguesas, boneless, alitas y papas cargadas que no vienen a jugar.</p>
+
+<a class="btn" href="https://wa.me/524426022789?text=Hola%20quiero%20hacer%20un%20pedido%20en%20Norteñitas">
+ORDENAR AHORA
+</a>
+
+</div>
+
+</section>
+
+<section class="reborujada">
+
+<div class="reborujada-container">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" style="width:100%;border-radius:12px">
+
+<div>
+
+<h2 style="font-family:Anton;color:#FFD000;font-size:50px">LA REBORUJADA</h2>
+
+<p>La hamburguesa más poderosa de Norteñitas.</p>
+
+<ul style="line-height:32px;font-size:18px">
+
+<li>🔥 3 carnes</li>
+<li>🥓 2 tocinos</li>
+<li>🧀 2 quesos</li>
+<li>🍍 toques de piña</li>
+<li>🥬 lechuga italiana</li>
+<li>🍅 jitomate</li>
+<li>🧅 cebolla morada</li>
+
+</ul>
+
+<p style="font-size:22px;font-weight:bold">509g de puro sabor</p>
+
+<a class="btn" href="https://wa.me/524426022789?text=Quiero%20la%20Reborujada">
+
+Pedir La Reborujada
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="menu" class="section">
+
+<h2>Nuestro Menú</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<h3>Hamburguesas</h3>
+<p>Jugosas, poderosas y llenadoras.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086">
+<h3>Boneless</h3>
+<p>Crujientes y bañados en salsa.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7">
+<h3>Alitas</h3>
+<p>Perfectas para compartir.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707">
+<h3>Papas cargadas</h3>
+<p>Con queso, carne y mucho sabor.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="combo" class="section">
+
+<div class="combo">
+
+<h2>🔥 COMBO MARTES 🔥</h2>
+
+<p>2 hamburguesas + 2 papas + 2 refrescos</p>
+
+<h1>$199</h1>
+
+<p>Disponible solo los martes</p>
+
+</div>
+
+</section>
+
+<section id="galeria" class="section">
+
+<h2>Galería</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086">
+<img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7">
+
+</div>
+
+</section>
+
+<section id="ubicacion" class="section">
+
+<h2>Visítanos</h2>
+
+<iframe class="map"
+src="https://maps.google.com/maps?q=Av%20Hacienda%20Las%20Espuelas%2076%20Quer%C3%A9taro&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+<p style="text-align:center;margin-top:20px">
+
+Av. Hacienda Las Espuelas 76 D, Planta Alta
+Santiago de Querétaro
+
+</p>
+
+<p style="text-align:center">
+
+Horario: Abre a las 5:00 PM
+
+</p>
+
+</section>
+
+<footer>
+
+<p>Norteñitas — Puro sabor del norte</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/524426022789?text=Hola%20quiero%20hacer%20un%20pedido%20en%20Norteñitas">
+
+WhatsApp
+
+</a>
+
+</body>
+</html>
